@@ -1,0 +1,34 @@
+Notations
+touppercase
+*snake_case=> to_upper_case
+*camelCase=>toUpperCase
+*PascalCase=>toUpperCase
+
+do avoid spaces =>
+
+there is no specific rule for naming HTML documents
+
+when spliting a word, DO NOT USE CAPS LETTER AFTER "-/_"
+
+
+two types of element tags in there
+1. inline(it take width of text content next word comes on the same line)
+    eg:strong tag,em tag,super tag,sub tag...
+2. Block (it take width of full tab next word comes on the next line)
+    eg:heading tags, p tags,...
+
+*the del tag is used to strike a word.
+*u tag is used underline.
+*a tag is used for hyperlink.
+
+*For representing words in the format as ordered & unordered list:
+    *<ol> tag used  for ordered list, and <li> tag for each elements in this tag.
+    eg:<ol>
+                     <li>HTML</li> 
+                     <li>CSS</li>
+                     <li>Java</li>
+                     <li>PYTHON</li>         
+        </ol>
+
+
+        

@@ -1,0 +1,30 @@
+HTML
+
+>hyper text markup language
+>devoloping structure of webpage
+>html(extention)
+
+>various tags <tagname>
+
+>  <opening-tag>  </closing-tag>
+
+>heading 
+*<h1>heading-name</h1>
+*<h2>heading-name</h2>
+
+
+
+
+                                    STRUCTURE OF HTML
+
+
+<html>
+<head>
+        <title> python-django</title>
+</head>
+
+<body>
+        <h1>Hello World</h1>
+</body>
+</html>
+

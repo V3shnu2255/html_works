@@ -1,0 +1,129 @@
+<!-- form -->
+<!-- input tag=<input></input> -->
+<!-- input types -->
+<!-- text=to input text data -->
+<!-- number=to input nos -->
+<!-- email= to input email -->
+<!-- radio button= for selecting only one option -->
+<!-- check box= for selecting multiple options -->
+<!-- password= for inputing passwords -->
+
+<!-- In the text box if we need to put a watermark eg:first name, we need to input a property called "placeholder" in the input tag -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student</title>
+</head>
+
+<body bgcolor="gold">
+    <h1>Student Registration Form</h1>
+
+    <form action="">
+        <div>
+            <label for="">Roll No</label>
+            <input type="text">
+        </div>
+        <br>
+
+        <div>
+            <label for="">Student Name</label>
+            <input type="text" placeholder="first name">
+            <input type="text" placeholder="last name">
+        </div>
+
+        <br>
+        <div>
+            <label for="">Father's Name</label>
+            <input type="text">
+        </div>
+        <br>
+        <div>
+            <label for="">Date of Birth</label>
+            <input type="date">
+        </div>
+        <br>
+        <div>
+            <label for="">Email</label>
+            <input type="email" placeholder="Enter Your Email" size="35">
+        </div>
+        <br>
+        <div>
+            <label for="">Password</label>
+            <input type="password">
+        </div>
+        <br>
+        <div>
+            <label for="">Mobile No</label>
+            <input type="text" value="+91" disabled size="3">
+            <input type="number">
+        </div>
+        <br>
+        <div>
+            <label for="">Gender</label>
+            <input type="radio" name="Gender">
+            <label for="">Male</label>
+            <input type="radio" name="Gender">
+            <label for=""> Female</label>
+
+
+        </div>
+        <br>
+        <div>
+            <label for="">Department</label>
+            <input type="checkbox"> <label for="">CSE</label>
+            <input type="checkbox"> <label for="">IT</label>
+            <input type="checkbox"> <label for="">ECE</label>
+            <input type="checkbox"> <label for="">CIVIL</label>
+            <input type="checkbox"> <label for="">MECH</label>
+
+        </div>
+        <br>
+        <div>
+            <label for="">Course</label>
+
+            <select name="" id="">
+                <option value="">Django</option>
+                <option value="">Testing</option>
+                <option value="">Machine learning</option>
+                <option value="">Data Science</option>
+
+
+            </select>
+        </div>
+        <br>
+        <div>
+            <label for="">Student photo</label>
+            <input type="file" accept="image/*">
+        </div>
+        <br>
+        <div>
+            <label for="">City</label>
+            <input type="text">
+
+        </div>
+        <br>
+        <div>
+            <label for="">Address</label>
+            <textarea name="" id="" rows="10" cols="55"></textarea>
+        </div>
+        
+        <br><br><br>
+        <div>
+            <center><button type="submit"> Njekkada Myre</button></center>
+
+
+        </div>
+
+
+
+    </form>
+
+
+</body>
+
+</html>
